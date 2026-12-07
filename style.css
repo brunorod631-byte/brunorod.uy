@@ -301,6 +301,7 @@ body.con-intro { overflow: hidden; }
 .proyecto { min-width: 0; background: var(--panel); border-radius: var(--radio); padding: 32px; }
 .proyecto h3 { font-size: 28px; margin-bottom: 12px; line-height: 1.2; }
 .proyecto > p:not(.etiqueta) { color: var(--suave); }
+.proyecto-enlace { display: inline-block; margin-top: 14px; font-size: 14px; color: var(--texto); text-decoration: underline; text-underline-offset: 3px; }
 .etiqueta { font-size: 12px; font-weight: 480; color: var(--suave); letter-spacing: 0.01em; margin-bottom: 8px; }
 .galeria { display: flex; gap: 10px; overflow-x: auto; margin-top: 16px; scroll-snap-type: x mandatory; scrollbar-width: thin; }
 .galeria img { flex: none; width: 150px; height: auto; border-radius: var(--radio); scroll-snap-align: start; }

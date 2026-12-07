@@ -19,6 +19,26 @@ window.CV = {
 
   proyectos: [
     {
+      nombre: 'Nextra App',
+      etiqueta: 'App Android + servidor',
+      texto:
+        'Handy por internet para equipos de trabajo: se entra con alias y PIN (sin número de teléfono), contactos, ' +
+        'grupos, chat y voz con un botón, con tono de llamada hasta que el otro contesta. La voz va comprimida en Opus ' +
+        '(unos 20 kbit/s) para andar con poca señal. Panel de administración web, bloqueos y soporte por tickets.',
+      stack: ['Kotlin', 'Jetpack Compose', 'Node.js', 'WebSocket', 'PostgreSQL', 'Opus'],
+      enlace: ['https://nextra.brunorod.uy', 'nextra.brunorod.uy'],
+    },
+    {
+      nombre: 'Hostería del Parque',
+      etiqueta: 'App + web para un hotel',
+      texto:
+        'Sistema de gestión para un hotel de San José: una sola app para todo el personal, con un sector por rol ' +
+        '(salón y comandas a cocina y barra, hospedaje, limpieza, mantenimiento con fotos de roturas, stock y administración), ' +
+        'handy entre el personal y pantallas de cocina en TV box o PC que se vinculan con un QR. Incluye la web pública del hotel.',
+      stack: ['Kotlin', 'Jetpack Compose', 'Node.js', 'WebSocket', 'SQLite'],
+      enlace: ['https://hosteriadelparque.com.uy', 'hosteriadelparque.com.uy'],
+    },
+    {
       nombre: 'CamLibre',
       etiqueta: 'App Android',
       texto:

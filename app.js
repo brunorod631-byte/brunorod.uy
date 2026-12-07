@@ -105,6 +105,10 @@
       el('p', { text: p.texto }),
       el('ul', { class: 'chips chips-chicos' }, ...p.stack.map((s) => el('li', { text: s }))),
     );
+    if (p.enlace) {
+      const [href, texto] = p.enlace;
+      card.append(el('a', { class: 'proyecto-enlace', href, target: '_blank', rel: 'noopener', text: texto + ' ↗' }));
+    }
     if (p.imagenes) {
       card.append(el('div', { class: 'galeria' },
         ...p.imagenes.map((img) => {
