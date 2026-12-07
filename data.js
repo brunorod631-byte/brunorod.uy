@@ -37,6 +37,7 @@ window.CV = {
         'handy entre el personal y pantallas de cocina en TV box o PC que se vinculan con un QR. Incluye la web pública del hotel.',
       stack: ['Kotlin', 'Jetpack Compose', 'Node.js', 'WebSocket', 'SQLite'],
       enlace: ['https://hosteriadelparque.com.uy', 'hosteriadelparque.com.uy'],
+      imagenes: ['salon', 'mesa', 'cuenta', 'hospedaje', 'limpieza', 'administracion'].map((n) => 'img/app/hosteria-' + n + '.webp'),
     },
     {
       nombre: 'CamLibre',
